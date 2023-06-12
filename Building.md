@@ -19,12 +19,12 @@ py compile.py
 
 ### Requirements
 - Python 3
-- Python packages in `requirements.txt` file
+- Python packages in `requirements.txt` file \
 You can install them using following command.
 ```bash
 pip install -r requirements.txt
 ```
-- PyInstaller
+- PyInstaller \
 You can install it using following command.
 ```bash
 pip install pyinstaller
@@ -39,7 +39,7 @@ git clone https://github.com/slonindyjski/SoftwareUpdater.git
 ```bash
 pyinstaller --noconsole --onefile --windowed --icon="img/elephant.ico" --hidden-import=customtkinter --hidden-import=PIL --hidden-import=requests --add-data="img;img/" --add-data="<CUSTOMTKINTER_PATH>;customtkinter/" SoftwareUpdater.py
 ```
-Replace `<CUSTOMTKINTER_PATH>` with the path of customtkinter. You can check it using `pip show customtkinter`, it will display location add `customtkinter` to it.
+- Replace `<CUSTOMTKINTER_PATH>` with the path of customtkinter. You can check it using `pip show customtkinter`, it will display location add `customtkinter` to it.
 3. You should have `SoftwareUpdater.exe` file in `dist` folder.
 
 ## Creating installer
@@ -52,7 +52,7 @@ Replace `<CUSTOMTKINTER_PATH>` with the path of customtkinter. You can check it 
 ```bash
 git clone https://github.com/slonindyjski/SoftwareUpdater.git
 ```
-2. Compile using NSIS.
+2. Compile NSIS script.
 ```bash
 makensis setup.nsi
 ```

@@ -1,2 +1,2 @@
-# Software Updater
-Software Updater is program for updating software.
+# Index
+- [Building](https://github.com/slonindyjski/SoftwareUpdater/wiki/Building)

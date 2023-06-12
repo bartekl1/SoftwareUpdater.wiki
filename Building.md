@@ -22,7 +22,7 @@ git clone https://github.com/slonindyjski/SoftwareUpdater.git
 ```bash
 pyinstaller --noconsole --onefile --windowed --icon="img/elephant.ico" --hidden-import=customtkinter --hidden-import=PIL --hidden-import=requests --add-data="img;img/" --add-data="<CUSTOMTKINTER_PATH>;customtkinter/" SoftwareUpdater.py
 ```
-Replace <CUSTOMTKINTER_PATH> with the path of customtkinter. You can check it using `pip show customtkinter`, it will display location add `customtkinter` to it.
+Replace `<CUSTOMTKINTER_PATH>` with the path of customtkinter. You can check it using `pip show customtkinter`, it will display location add `customtkinter` to it.
 3. You should have `SoftwareUpdater.exe` file in `dist` folder.
 
 # Creating installer

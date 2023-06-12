@@ -5,5 +5,5 @@ WinGet requires Windows 10 1809 (build 17763) or later.
 Installation instruction is available [here](https://github.com/microsoft/winget-cli#installing-the-client).
 
 **Software Updates checks for updates very long**
-Make sure it is not first time when you use WinGet. \
+1. Make sure it is not first time when you use WinGet. \
 If it is first time use `winget upgrade` command and accept terms.

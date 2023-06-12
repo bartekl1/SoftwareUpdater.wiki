@@ -4,7 +4,11 @@
 - Python 3
 
 ## Building
-1. Run `compile.py` file.
+1. Clone source code.
+```bash
+git clone https://github.com/slonindyjski/SoftwareUpdater.git
+```
+2. Run `compile.py` file.
 ```bash
 py compile.py
 ```

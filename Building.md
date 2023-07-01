@@ -6,7 +6,7 @@
 ## Building
 1. Clone source code.
 ```bash
-git clone https://github.com/barteklorenc/SoftwareUpdater.git
+git clone https://github.com/bartekl1/SoftwareUpdater.git
 ```
 2. Run `compile.py` file.
 ```bash
@@ -33,7 +33,7 @@ pip install pyinstaller
 ### Building
 1. Clone source code.
 ```bash
-git clone https://github.com/barteklorenc/SoftwareUpdater.git
+git clone https://github.com/bartekl1/SoftwareUpdater.git
 ```
 2. Compile using PyInstaller.
 ```bash
@@ -50,7 +50,7 @@ pyinstaller --noconsole --onefile --windowed --icon="img/elephant.ico" --hidden-
 ### Building
 1. Clone source code.
 ```bash
-git clone https://github.com/barteklorenc/SoftwareUpdater.git
+git clone https://github.com/bartekl1/SoftwareUpdater.git
 ```
 2. Compile NSIS script.
 ```bash

@@ -6,7 +6,7 @@
 ## Kompilowanie
 1. Sklonuj kod źródłowy.
 ```bash
-git clone https://github.com/barteklorenc/SoftwareUpdater.git
+git clone https://github.com/bartekl1/SoftwareUpdater.git
 ```
 2. Uruchom plik `compile.py`.
 ```bash
@@ -33,7 +33,7 @@ pip install pyinstaller
 ### Kompilowanie
 1. Sklonuj kod źródłowy.
 ```bash
-git clone https://github.com/barteklorenc/SoftwareUpdater.git
+git clone https://github.com/bartekl1/SoftwareUpdater.git
 ```
 2. Skompiluj korzystając z PyInstaller.
 ```bash
@@ -50,7 +50,7 @@ pyinstaller --noconsole --onefile --windowed --icon="img/elephant.ico" --hidden-
 ### Kompilowanie
 1. Sklonuj kod źródłowy.
 ```bash
-git clone https://github.com/barteklorenc/SoftwareUpdater.git
+git clone https://github.com/bartekl1/SoftwareUpdater.git
 ```
 2. Skompiluj skrypt NSIS.
 ```bash

@@ -6,7 +6,7 @@
 ## Building
 1. Clone source code.
 ```bash
-git clone https://github.com/slonindyjski/SoftwareUpdater.git
+git clone https://github.com/barteklorenc/SoftwareUpdater.git
 ```
 2. Run `compile.py` file.
 ```bash
